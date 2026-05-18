@@ -50,5 +50,7 @@ Build the project using Ctrl + Shift + B.
 
 Press F5 or click the green Start button to launch the desktop application.
 
+// Basic README template because of time constraints. For a more comprehensive README, consider adding sections such as "Features", "Contributing", "Testing", and "Contact Information".
+
 License
 This project is open-source and available under the MIT License.
